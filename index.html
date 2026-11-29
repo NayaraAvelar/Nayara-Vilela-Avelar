@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Nayara Vilela Avelar</title>
+    
+    <!--Link para o arquivo de estilos CSS-->
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <!--Cabeçalho fixo de navegação por âncoras-->
+    <header>
+        <nav class="navbar">
+            <div class="logo"> Nayara Vilela Avelar </div>
+
+        <!--Botão de menu para dispositivos móveis-->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button>
+        
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#sobre">Sobre mim</a></li>
+            <li><a href="#formacao">Formação</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <!--Botão para alternar entre tema claro e escuro-->
+            <li><button id="theme-toggle" class="btn-tema">Tema escuro</button></li>
+        </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!--Seção 1: Sobre mim-->
+        <section id="sobre" class="secao">
+            <div class="container">
+                <h1>Sobre mim</h1>
+                <img src="sobremim.jpeg" class="banner-secao"> 
+                <p>Meu nome é <strong>Nayara Vilela Avelar</strong>.</p> 
+                <p>Sou Engenheira Ambiental, Mestre e Doutora em Engenharia Civil e estudante de Ciência da Computação.</p>
+                <p>Meus hobbies são ler livros, treinar, dançar e assistir séries.</p>
+                <p>Procuro aprimorar minhas habilidades em programação e construir soluções práticas para a web</p>
+             </div>
+        </section>
+
+        <!--Seção 2: Formação-->
+        <section id="formacao" class="secao">
+            <div class="container">
+                <h1>Formação</h1>
+                <img src="formacao.jpeg" class="banner-secao"> 
+                <div class="card">
+                    <h3>Ensino Superior</h3>
+                    <p><strong>Engenharia Ambiental</strong></p>
+                    <p>Instituição: Universidade Federal de Viçosa (UFV) | Ano de conclusão: 2010</p>
+                    <p><strong>Engenharia de Segurança do Trabalho</strong></p>
+                    <p>Instituição: Faculdade Pitágoras | Ano de conclusão: 2013</p> 
+                    <p><strong>Ciência da Computação</strong></p>
+                    <p>Instituição: Centro Universitário Internacional UNINTER | Status: cursando</p>
+                </div>
+                <div class="card">
+                    <h3>Pós-Graduação</h3>
+                    <p><strong>Mestrado em Engenharia Civil</strong></p>
+                    <p>Instituição: Universidade Federal de Viçosa (UFV) | Ano de conclusão: 2012</p>
+                    <p><strong>Doutorado em Engenharia Civil</strong></p>
+                    <p>Instituição: Universidade Federal de Viçosa (UFV) | Ano de conclusão: 2017</p> 
+                </div>
+                <div class="card">
+                    <h3>Cursos Complementares</h3>
+                    <ul>
+                        <li>Treinamento sobre Avaliação do Ciclo de Vida com SimaPro - ACV Brasil</li>
+                        <li>Pesquisa e tabulação de dados - UFV</li>
+                        <li>Recuperação de áreas degradadas - UFV</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Idiomas</h3>
+                    <ul>
+                        <li>Português: Nativo</li>
+                        <li>Inglês: Avançado</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!--Seção 3: Portfólio-->
+        <section id="portfolio" class="secao">
+            <div class="container">
+                <h1>Portfólio</h1>
+                <img src="portfolio.jpeg" class="banner-secao"> 
+                <p>Confira abaixo alguns dos meus trabalhos desenvolvidos:</p>
+                <div class="grid-portfolio">
+                    <div class="card">
+                        <h3>Life cycle and techno-economic assessment of acid washing as a pretreatment in the production of microalgal hydrochar through hydrothermal carbonization.</h3>
+                        <p>Avaliação dos efeitos do pré-tratamento ácido da biomassa microalgal antes da carbonização hidrotérmica na produção de hidrocarvão, considerando aspectos técnicos, econômicos e ambientais.</p>
+                        <a href="https://doi.org/10.1016/j.jece.2026.123714" target="_blank" class="btn">Ver trabalho</a>
+                    </div>
+                    <div class="card">
+                        <h3>Computational modeling of biosludge drying.</h3>
+                        <p>Implementação de um modelo de simulação para processos de secagem de lodo biológico a fim de prever a distribuição de temperatura e umidade no interior do lodo.</p>
+                        <a href="https://doi.org/10.31686/ijier.vol9.iss8.3280" target="_blank" class="btn">Ver trabalho</a>
+                    </div>
+                    <div class="card">
+                        <h3>Thermal drying of industrial sludge using forced aeration.</h3>
+                        <p>Investigação de um sistema industrial de secagem de lodo biológico utilizando gases quentes provenientes de uma fornalha a carvão, buscando aumentar o teor de sólidos do lodo para acima de 50%, considerado adequado para a combustão em caldeiras de biomassa.</p>
+                        <a href="https://doi.org/10.1080/09593330.2018.1470679" target="_blank" class="btn">Ver trabalho</a>
+                    </div>
+                    <div class="card">
+                        <h3>Evaluation of briquettes made from textile industry solid waste.</h3>
+                        <p>Estudo do potencial de uso de resíduos da indústria têxtil para a produção de briquetes.</p>
+                        <a href="https://doi.org/10.1016/j.renene.2016.01.075" target="_blank" class="btn">Ver trabalho</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Seção 4: Contato-->
+        <section id="contato" class="secao">
+            <div class="container">
+                <h1>Contato</h1>
+                <img src="contato.jpeg" class="banner-secao"> 
+                <p>Preencha o formulário abaixo para entrar em contato comigo:</p>
+                
+                <!--Formulário com validação via JavaScript-->
+                <form id="form-contato" novalidate>
+                    <div class="campo">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+                    </div>
+                    <div class="campo">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" placeholder="exemplo@dominio.com" required>
+                    </div>
+                    <div class="campo">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva suma mensagem aqui..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Enviar mensagem</button>
+                </form>
+                
+                <!--Elemento visual para exibir mensagens de erro ou confirmação-->
+                <div id="feedback-mensagem" class="feedback oculto"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Desenvolvido por Nayara Vilela Avelar. Todos os direitos reservados.</p>
+    </footer>
+
+    <!--Importação do arquivo JavaScript-->
+    <script src="script.js"></script>
+
+</body>
+</html>
